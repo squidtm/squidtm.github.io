@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset='utf-8'>
+    <title>
+        {% if page.title %}
+            {{ page.title }} &mdash; {{ site.name }}
+        {% else %} 
+            {{ site.name }} &mdash; {{ site.description }}
+        {% endif %}
+    </title>
+
+    {% if site.highlighter %}
+        <link rel='stylesheet' href='/assets/css/syntax.css' type='text/css'>
+    {% endif %}
+    
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+    <style>
+        body { max-width: 700px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+        img { max-width: 100%; height: auto; }
+        .portrait { float: left; width: 29%; min-width: 140px; margin: 0.3rem 1.5rem 1rem 0; }
+        hr { clear: both; }
+    </style>
+</head>
+
+<body>
+    {% include header.html %}
+
+    {{ content }}
+<hr>
+    <p><small> <i>Built with <a href="https://jekyllrb.com/">Jekyll</a> and  <a href="https://github.com/cyevgeniy/jekyll-true-minimal/">true minimal theme</a></i> </small></p>
+</body>
+</html>
