@@ -1,0 +1,14 @@
+name: "Squid Tamar-Mattis"
+description: "PhD Candidate in Linguistics"
+url: "https://squidtm.github.io"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - LICENSE
